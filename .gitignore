@@ -1,0 +1,323 @@
+# ============================================================================
+# SEMANTIC CACHE PRODUCTION AGENT - .gitignore
+# ============================================================================
+
+# ============================================================================
+# CRITICAL: Secrets & Credentials (NUNCA subir a GitHub)
+# ============================================================================
+.env
+.env.local
+.env.*.local
+*.env
+.env.*
+secrets/
+credentials/
+*.key
+*.pem
+*.cert
+
+# API Keys backup files
+*_backup.env
+.env.backup
+
+# ============================================================================
+# Python
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# ============================================================================
+# Virtual Environments
+# ============================================================================
+.venv/
+venv/
+ENV/
+env/
+.env/
+env.bak/
+venv.bak/
+pythonenv*/
+
+# uv (Python package manager)
+.uv/
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# ============================================================================
+# IDEs & Editors
+# ============================================================================
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# ============================================================================
+# Operating Systems
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# Logs & Databases
+# ============================================================================
+*.log
+logs/
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================================
+# Redis & Docker
+# ============================================================================
+# Redis dumps
+dump.rdb
+appendonly.aof
+*.rdb
+*.aof
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+docker/volumes/
+
+# ============================================================================
+# LangChain / LangGraph / LangSmith
+# ============================================================================
+# LangGraph Studio
+.langgraph_api/
+.langgraph/
+
+# LangSmith cache
+.langsmith/
+langsmith_cache/
+
+# LangChain cache
+.langchain/
+langchain_cache/
+
+# Vector stores (local)
+chroma_db/
+faiss_index/
+vector_store/
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+# Redis data (local development)
+redis-data/
+data/redis/
+
+# Knowledge base artifacts
+kb_artifacts/
+embeddings_cache/
+
+# Performance logs
+performance_logs/
+*.perf
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# ============================================================================
+# Documentation (Optional - Uncomment if you don't want to version)
+# ============================================================================
+# docs/
+PROGRESS.md
+AUDIT_REPORT.md
+TESTING.md
+DEVELOPMENT.md
+tests/
+scripts/
+
+# ============================================================================
+# Build & Deployment
+# ============================================================================
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# CloudFormation
+cfn-output.yaml
+
+# Pulumi
+Pulumi.*.yaml
+
+# ============================================================================
+# Misc
+# ============================================================================
+# Sentry
+.sentryclirc
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# pipx
+.local/
+
+# ============================================================================
+# Gradio
+# ============================================================================
+# Gradio cache
+gradio_cached_examples/
+flagged/
+
+# ============================================================================
+# FastAPI
+# ============================================================================
+# Static files (if generated)
+static/uploads/
+
+# ============================================================================
+# Personal development files
+# ============================================================================
+# Scratch files
+scratch/
+playground/
+experiments/
+sandbox/
+
+# Personal notes
+TODO.md
+NOTES.md
+IDEAS.md
+
+# ============================================================================
+# END OF .gitignore
+# ============================================================================
+
+# ============================================================================
+# Agent
+# ============================================================================
+.agent/
+.agent_cache/
+agent_state/

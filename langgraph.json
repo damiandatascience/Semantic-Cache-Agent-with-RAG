@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "agent": "./app/agent/workflow.py:agent_app"
+  },
+  "env": ".env"
+}
